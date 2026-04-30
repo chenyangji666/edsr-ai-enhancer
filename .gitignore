@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model weights (too large for git, user should download separately)
+models/*.pt
+
+# Output directory
+EDSR_Output/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated files
+更新右键菜单_自动生成.reg
